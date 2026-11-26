@@ -1,0 +1,22 @@
+{
+  "name": "projeto-final-web2",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "scripts": {
+    "predev": "npx prisma db push",
+    "dev": "nodemon src/server.js",
+    "prestart": "npx prisma db push",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9",
+    "prisma": "^5.22.0"
+  }
+}   
